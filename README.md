@@ -1,2 +1,5 @@
-# cruzx-mindvault
-Tamper-evident agent memory. Append-only signed ledger with cryptographic provenance. Blacksteel 5★.
+# Novax3
+
+Planned: tamper-evident agent memory. Design scope: append-only signed ledger with cryptographic provenance.
+
+No implementation yet. This repository is a specification scaffold.
